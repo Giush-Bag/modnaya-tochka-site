@@ -1,4 +1,48 @@
 {
+    "photos/blog/blog-mt-01/epica-cover.jpg": {
+        "w": 2400,
+        "h": 1260,
+        "widths": [
+            480,
+            800,
+            1200,
+            2400
+        ],
+        "hash": "b8dc7ada69f457519b0cd512a2a16d17"
+    },
+    "photos/blog/blog-mt-01/epica-fig-01-etapy.jpg": {
+        "w": 2400,
+        "h": 1336,
+        "widths": [
+            480,
+            800,
+            1200,
+            2400
+        ],
+        "hash": "555569f8466b15dbc448df072974acf9"
+    },
+    "photos/blog/blog-mt-01/epica-fig-02-ceny.jpg": {
+        "w": 2400,
+        "h": 1638,
+        "widths": [
+            480,
+            800,
+            1200,
+            2400
+        ],
+        "hash": "bc1a1a3d067979f4022907092b52fe49"
+    },
+    "photos/blog/blog-mt-01/epica-fig-03-uhod.jpg": {
+        "w": 2400,
+        "h": 1744,
+        "widths": [
+            480,
+            800,
+            1200,
+            2400
+        ],
+        "hash": "fd39e5c2e74f36f3bb4c93a14d6f576b"
+    },
     "photos/certificates/arcos.jpg": {
         "w": 1920,
         "h": 1440,

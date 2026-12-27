@@ -47,6 +47,19 @@
 .body img{width:100%;height:auto;border-radius:20px}
 .body figure{margin:34px 0}
 .body figure img{margin:0}
+/* инфографика в статье: на всю ширину колонки, клик — крупно (лайтбокс в post.js) */
+.body .art-fig picture{display:block}
+.body .zoom{display:block;text-decoration:none;cursor:zoom-in;border-radius:20px}
+.body .zoom:focus-visible{outline:2px solid var(--mauve);outline-offset:4px}
+/* таблицы (цены и т. п.): на телефоне — прокрутка внутри блока, а не всей страницы */
+.body .table-wrap{overflow-x:auto;margin:0 0 26px;-webkit-overflow-scrolling:touch}
+.body table{width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.45}
+.body th,.body td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.body th{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brown-l)}
+.body td:last-child{white-space:nowrap;color:var(--brown)}
+@media (max-width:560px){.body table{font-size:15px}.body th,.body td{padding:10px 8px}}
+dialog.lb-wide{max-width:min(96vw,1400px)}
+dialog.lb-wide img{max-height:90vh;border-radius:12px}
 .body figcaption{font-size:14px;color:var(--brown-l);margin-top:10px}
 .body a{color:var(--mauve-d);text-decoration:underline;text-underline-offset:3px}
 .body h3{font-size:clamp(26px,2.4vw,32px);margin:40px 0 14px;color:var(--brown)}
