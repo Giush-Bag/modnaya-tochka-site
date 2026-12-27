@@ -510,3 +510,79 @@ html.ycm-on{overflow:hidden}
 .book-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .book .book-note{color:#cdbbb3}
 .foot-legal{display:flex;flex-wrap:wrap;gap:4px 24px}
+
+/* «Наши направления»: плитки-инфографика вместо фото (App\Support\DirectionTile).
+   Цены и мастера — из прайса. Container queries: на невысоких/узких плитках второстепенное скрывается. */
+.dir-ig{container-type:size}
+.dir-full{grid-column:1/-1 !important}
+.dir-ig .ig{position:absolute;inset:0;padding:24px 24px 100px;overflow:hidden;display:flex;flex-direction:column;gap:14px;transition:transform 1.2s var(--ease)}
+.dir-ig:hover .ig{transform:scale(1.02)}
+.dir-ig .ig>*:not(.ig-art){position:relative;z-index:1}
+.ig-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ig-who{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mauve-d)}
+.ig-tag{font-size:11.5px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.7);color:var(--brown-m);white-space:nowrap}
+.ig-list{list-style:none;margin:0;padding:0;font-size:14.5px;display:grid;gap:9px;max-width:330px}
+.ig-list li{display:flex;align-items:baseline;gap:8px;color:var(--brown-m);white-space:nowrap}
+.ig-list li span{overflow:hidden;text-overflow:ellipsis}
+.ig-list li::after{content:"";order:2;flex:1;min-width:12px;border-bottom:1px dotted rgba(58,41,36,.25);transform:translateY(-4px)}
+.ig-list li b{order:3;font-weight:600;color:var(--brown)}
+.ig-art{position:absolute;z-index:0;pointer-events:none;color:var(--mauve)}
+.ig-art svg{display:block;width:100%;height:100%}
+.ig-art-nails{right:92px;bottom:14px;width:96px;height:96px;color:#c99aa8}
+.ig-art-brow{right:18px;bottom:26px;width:96px;height:48px}
+.ig-art-scissors{right:20px;bottom:24px;width:54px;height:54px}
+.ig-art-drop{right:90px;top:20px;width:150px;height:150px;color:rgba(255,255,255,.55)}
+.ig-sw{display:flex;gap:10px;margin-top:4px}
+.ig-sw i{width:38px;height:38px;border-radius:50%;box-shadow:inset 0 0 0 3px rgba(255,255,255,.7),0 6px 14px rgba(58,41,36,.12)}
+.ig-sw-l{font-size:12px;color:var(--brown-l);margin-top:-4px}
+.ig-steps{list-style:none;margin:auto 0 18px;padding:0;display:flex;max-width:520px}
+.ig-steps li{flex:1;position:relative;font-size:12px;line-height:1.3;color:var(--brown-m);padding-right:8px}
+.ig-steps li::before{content:"";position:absolute;left:34px;right:6px;top:15px;border-top:1px dashed rgba(155,104,120,.5)}
+.ig-steps li:last-child::before{display:none}
+.ig-steps i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mauve);color:#fff;font-style:normal;font-family:var(--serif);font-size:17px;margin-bottom:8px}
+.ig-steps li:last-child i{background:var(--brown)}
+.ig-nums{display:flex;gap:26px;margin-top:2px}
+.ig-nums div{font-family:var(--serif);font-size:38px;line-height:1;color:#fff;white-space:nowrap}
+.ig-nums small{display:block;font-family:var(--sans);font-size:12px;color:#cdbbb3;margin-top:6px}
+/* фоны */
+.t-a{background:radial-gradient(120% 90% at 85% 10%,var(--mauve-l),transparent 60%),linear-gradient(160deg,var(--cream),var(--cream-2))}
+.t-b{background:radial-gradient(90% 120% at 90% 0%,#5a3c42,transparent 60%),var(--brown)}
+.t-c{background:linear-gradient(160deg,var(--mauve-xl),var(--mauve-l))}
+.t-d{background:linear-gradient(160deg,#fff,var(--cream))}
+.t-e{background:radial-gradient(80% 130% at 95% 10%,#b98896,transparent 60%),var(--mauve)}
+/* подпись и цвета по теме */
+.dir-ig .cap{background:none}
+.ig-light h3{color:var(--brown);text-shadow:none}
+.ig-light .from{color:var(--mauve-d)}
+.ig-light .go{background:var(--brown);color:var(--paper)}
+.ig-light:hover .go{background:var(--mauve-d)}
+.ig-dark .from{color:#d9b9c2}
+.ig-dark .ig-who{color:#d9b9c2}
+.ig-dark .ig-tag{background:rgba(255,255,255,.12);color:#eadbd5}
+.ig-dark .ig-list li{color:#d6c6bf}.ig-dark .ig-list li b{color:#fff}.ig-dark .ig-list li::after{border-color:rgba(255,255,255,.25)}
+.ig-mauve .from{color:#fbeef1}
+.ig-mauve .ig-who{color:#fbeef1}
+.ig-mauve .ig-tag{background:rgba(255,255,255,.18);color:#fff}
+.ig-mauve .ig-list{grid-template-columns:1fr 1fr;column-gap:28px;max-width:520px}
+.ig-mauve .ig-list li{color:#f4e6ea}.ig-mauve .ig-list li b{color:#fff}.ig-mauve .ig-list li::after{border-color:rgba(255,255,255,.35)}
+.dir-ig.c .ig-list,.dir-ig.d .ig-list{font-size:13.5px;gap:7px;margin-top:4px}
+@container (max-height:440px){ .ig-steps,.ig-sw-l{display:none} }
+@container (max-height:250px){
+  .dir-ig .ig{padding-top:18px}
+  .ig-top{display:none}
+  .dir-ig.c .ig-list,.dir-ig.d .ig-list{display:none}
+  .ig-mauve .ig-list li:nth-child(n+3){display:none}
+  .ig-nums{margin-top:0}
+}
+@container (max-width:560px){
+  .ig-steps li{font-size:11px}
+  .ig-mauve .ig-list{grid-template-columns:1fr}
+  .ig-mauve .ig-list li:nth-child(n+2){display:none}
+  .ig-nums{gap:16px}.ig-nums div{font-size:26px}
+  .ig-art-nails,.ig-art-drop{display:none}
+}
+@container (max-width:240px){
+  .ig-art-brow,.ig-art-scissors{top:20px;bottom:auto;left:18px;right:auto}
+  .ig-tag,.dir-ig .ig-list{display:none}
+  .dir-ig h3{font-size:26px}
+}
